@@ -1,0 +1,3 @@
+Link on using geojson in github...
+
+https://github.com/garymd210/test/blob/master/states.geojson
