@@ -1,1 +1,3 @@
-Welcome to the test wiki!
+Link to how to use geojson in github...
+
+https://github.com/garymd210/test/blob/master/states.geojson
